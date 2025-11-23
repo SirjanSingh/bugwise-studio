@@ -129,7 +129,7 @@ const Login = () => {
 
             <div className="mt-4 text-center">
               <button
-                onClick={() => {}}
+                onClick={() => navigate("/password-recovery")}
                 className="text-sm text-muted-foreground hover:text-primary transition-colors"
               >
                 Forgot password?

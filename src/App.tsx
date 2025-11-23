@@ -5,6 +5,8 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
 import Login from "./pages/Login";
+import Signup from "./pages/Signup";
+import PasswordRecovery from "./pages/PasswordRecovery";
 import Editor from "./pages/Editor";
 import Analysis from "./pages/Analysis";
 import IssueDetail from "./pages/IssueDetail";
@@ -22,6 +24,8 @@ const App = () => (
         <Routes>
           <Route path="/" element={<Landing />} />
           <Route path="/login" element={<Login />} />
+          <Route path="/signup" element={<Signup />} />
+          <Route path="/password-recovery" element={<PasswordRecovery />} />
           <Route path="/editor" element={<Editor />} />
           <Route path="/analysis/:runId" element={<Analysis />} />
           <Route path="/analysis/:runId/issue/:issueIndex" element={<IssueDetail />} />
