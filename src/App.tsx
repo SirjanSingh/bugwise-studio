@@ -4,6 +4,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Landing from "./pages/Landing";
+import Login from "./pages/Login";
 import Editor from "./pages/Editor";
 import Analysis from "./pages/Analysis";
 import IssueDetail from "./pages/IssueDetail";
@@ -20,6 +21,7 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Landing />} />
+          <Route path="/login" element={<Login />} />
           <Route path="/editor" element={<Editor />} />
           <Route path="/analysis/:runId" element={<Analysis />} />
           <Route path="/analysis/:runId/issue/:issueIndex" element={<IssueDetail />} />
