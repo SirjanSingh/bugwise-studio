@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { FileUpload } from "@/components/FileUpload";
 import { Button } from "@/components/ui/button";
 import { useNavigate } from "react-router-dom";
-import { History, Sparkles, Shield, Zap, Brain } from "lucide-react";
+import { History, Sparkles, Shield, Zap, Brain, LogIn } from "lucide-react";
 
 const Landing = () => {
   const navigate = useNavigate();
@@ -60,10 +60,16 @@ const Landing = () => {
             </div>
             <h1 className="text-2xl font-bold">Bug Detector</h1>
           </div>
-          <Button variant="outline" onClick={() => navigate("/runs")} className="gap-2">
-            <History className="w-4 h-4" />
-            View History
-          </Button>
+          <div className="flex gap-3">
+            <Button variant="outline" onClick={() => navigate("/runs")} className="gap-2">
+              <History className="w-4 h-4" />
+              View History
+            </Button>
+            <Button onClick={() => navigate("/login")} className="gap-2">
+              <LogIn className="w-4 h-4" />
+              Sign In
+            </Button>
+          </div>
         </motion.div>
 
         {/* Hero Section */}
